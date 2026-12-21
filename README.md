@@ -1,8 +1,8 @@
 # SKYDUEL — Canyon Run
 
-![make.fun bounty](https://make.fun/badge/best-flight-game-20261220-1200.svg)
-![rank](https://make.fun/badge/best-flight-game-20261220-1200/Lightbeteceh/best-flight-game-20261220/rank.svg)
-![reward](https://make.fun/badge/best-flight-game-20261220-1200/Lightbeteceh/best-flight-game-20261220/reward.svg)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/Lightbeteceh/best-flight-game-20261220/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/Lightbeteceh/best-flight-game-20261220/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 A bold, flat-shaded flight race through a faceted red-rock canyon.
 Twelve striped gates, one rival ace on your wing, no brakes.
