@@ -1,0 +1,49 @@
+@font-face {
+  font-family: "SkySerif";
+  src: url("fonts/LiberationSerif-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "SkySans";
+  src: url("fonts/LiberationSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #2b1530;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "SkySans", Verdana, sans-serif;
+}
+
+.stage {
+  width: min(1280px, 100vw);
+  padding: 12px;
+}
+
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #35a9d6;
+  border: 6px solid #2b1530;
+  outline: 3px solid #f06423;
+}
+
+/* Screenshot staging: canvas fills the viewport exactly. */
+body.shot .stage { width: 1280px; padding: 0; }
+body.shot canvas#game { border: none; outline: none; }
+body.shot .foot { display: none; }
+
+.foot {
+  margin: 10px 2px 0;
+  color: #ffedb8;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
